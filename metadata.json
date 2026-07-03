@@ -1,0 +1,6 @@
+{
+  "name": "SantePlus",
+  "description": "Une plateforme de santé préventive et intelligente propulsée par l'IA pour l'analyse des symptômes, le suivi des constantes et la gestion optimisée des patients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
